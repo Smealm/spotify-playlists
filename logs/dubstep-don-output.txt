@@ -2,7 +2,7 @@
 Spotify Playlist Archive Sync
 Current playlist order on top, full history below
 Duplicates: same Spotify ID, or same name/artist/duration
-Started: 2026-11-28T01:42:28.755982+00:00
+Started: 2026-11-29T00:08:24.456789+00:00
 ======================================================================
 
 Reading the archived history...
@@ -18,106 +18,58 @@ Target archive: 1655 unique tracks
 Duplicates dropped: 218 (same id: 200, same name/artist/duration: 18)
 
 Reading the archive playlist...
-Archive playlist before: 1653 item(s)
-Removing 1 playlist item(s)...
-  removal 1/1: 1 item(s)
-Adding 3 missing track(s)...
-  added 3/3
-Reorder plan: 84 operation(s) for 1655 item(s).
-Applying 84 reorder operation(s)...
-  move 1/84: 1 item(s) from 13 to 4
-  move 2/84: 8 item(s) from 6 to 5
-  move 3/84: 1 item(s) from 1652 to 13
-  move 4/84: 5 item(s) from 15 to 14
-  move 5/84: 4 item(s) from 21 to 20
-  move 6/84: 1 item(s) from 1653 to 24
-  move 7/84: 2 item(s) from 26 to 25
-  move 8/84: 1 item(s) from 1654 to 27
-  move 9/84: 3 item(s) from 29 to 28
-  move 10/84: 1 item(s) from 33 to 32
-  move 11/84: 1 item(s) from 37 to 33
-  move 12/84: 2 item(s) from 36 to 34
-  move 13/84: 10 item(s) from 37 to 36
-  move 14/84: 1 item(s) from 49 to 46
-  move 15/84: 1 item(s) from 49 to 47
-  move 16/84: 4 item(s) from 49 to 48
-  move 17/84: 1 item(s) from 54 to 52
-  move 18/84: 9 item(s) from 54 to 53
-  move 19/84: 3 item(s) from 64 to 62
-  move 20/84: 3 item(s) from 66 to 65
-  move 21/84: 1 item(s) from 71 to 68
-  move 22/84: 1 item(s) from 73 to 69
-  move 23/84: 16 item(s) from 72 to 70
-  move 24/84: 1 item(s) from 89 to 86
-  move 25/84: 6 item(s) from 89 to 87
-  move 26/84: 1 item(s) from 96 to 93
-  move 27/84: 6 item(s) from 96 to 94
-  move 28/84: 1 item(s) from 104 to 100
-  move 29/84: 10 item(s) from 103 to 101
-  move 30/84: 1 item(s) from 115 to 111
-  move 31/84: 1 item(s) from 115 to 112
-  move 32/84: 3 item(s) from 115 to 113
-  move 33/84: 1 item(s) from 119 to 116
-  move 34/84: 1 item(s) from 122 to 117
-  move 35/84: 1 item(s) from 120 to 118
-  move 36/84: 1 item(s) from 123 to 119
-  move 37/84: 1 item(s) from 123 to 120
-  move 38/84: 4 item(s) from 123 to 121
-  move 39/84: 2 item(s) from 128 to 125
-  move 40/84: 1 item(s) from 129 to 127
-  move 41/84: 1 item(s) from 131 to 128
-  move 42/84: 1 item(s) from 133 to 129
-  move 43/84: 2 item(s) from 132 to 130
-  move 44/84: 1 item(s) from 136 to 132
-  move 45/84: 1 item(s) from 136 to 133
-  move 46/84: 2 item(s) from 136 to 134
-  move 47/84: 1 item(s) from 139 to 136
-  move 48/84: 2 item(s) from 139 to 137
-  move 49/84: 1 item(s) from 144 to 139
-  move 50/84: 1 item(s) from 144 to 140
-  move 51/84: 14 item(s) from 143 to 141
-  move 52/84: 1 item(s) from 160 to 155
-  move 53/84: 2 item(s) from 159 to 156
-  move 54/84: 1 item(s) from 160 to 158
-  move 55/84: 1 item(s) from 162 to 159
-  move 56/84: 1 item(s) from 162 to 160
-  move 57/84: 1 item(s) from 165 to 161
-  move 58/84: 1 item(s) from 165 to 162
-  move 59/84: 2 item(s) from 165 to 163
-  move 60/84: 1 item(s) from 168 to 165
-  move 61/84: 5 item(s) from 168 to 166
-  move 62/84: 1 item(s) from 174 to 172
-  move 63/84: 4 item(s) from 174 to 173
-  move 64/84: 1 item(s) from 184 to 177
-  move 65/84: 1 item(s) from 184 to 178
-  move 66/84: 3 item(s) from 181 to 179
-  move 67/84: 1 item(s) from 185 to 182
-  move 68/84: 2 item(s) from 184 to 183
-  move 69/84: 2 item(s) from 187 to 185
-  move 70/84: 1 item(s) from 188 to 187
-  move 71/84: 1 item(s) from 190 to 188
-  move 72/84: 1 item(s) from 192 to 189
-  move 73/84: 1 item(s) from 191 to 190
-  move 74/84: 1 item(s) from 194 to 191
-  move 75/84: 3 item(s) from 193 to 192
-  move 76/84: 1 item(s) from 197 to 195
-  move 77/84: 1 item(s) from 197 to 196
-  move 78/84: 1 item(s) from 199 to 197
-  move 79/84: 1 item(s) from 199 to 198
-  move 80/84: 1 item(s) from 706 to 199
-  move 81/84: 41 item(s) from 202 to 200
-  move 82/84: 100 item(s) from 243 to 242
-  move 83/84: 100 item(s) from 343 to 342
-  move 84/84: 55 item(s) from 443 to 442
+Archive playlist before: 1655 item(s)
+No tracks are missing from the archive playlist.
+Reorder plan: 39 operation(s) for 1655 item(s).
+Applying 39 reorder operation(s)...
+  move 1/39: 1 item(s) from 55 to 54
+  move 2/39: 2 item(s) from 61 to 60
+  move 3/39: 1 item(s) from 73 to 71
+  move 4/39: 1 item(s) from 78 to 76
+  move 5/39: 1 item(s) from 81 to 80
+  move 6/39: 1 item(s) from 83 to 82
+  move 7/39: 1 item(s) from 86 to 84
+  move 8/39: 1 item(s) from 86 to 85
+  move 9/39: 1 item(s) from 88 to 87
+  move 10/39: 1 item(s) from 105 to 103
+  move 11/39: 1 item(s) from 105 to 104
+  move 12/39: 1 item(s) from 111 to 110
+  move 13/39: 1 item(s) from 114 to 113
+  move 14/39: 1 item(s) from 119 to 117
+  move 15/39: 1 item(s) from 121 to 120
+  move 16/39: 1 item(s) from 125 to 123
+  move 17/39: 1 item(s) from 129 to 125
+  move 18/39: 3 item(s) from 135 to 134
+  move 19/39: 1 item(s) from 145 to 144
+  move 20/39: 1 item(s) from 147 to 146
+  move 21/39: 1 item(s) from 155 to 154
+  move 22/39: 1 item(s) from 159 to 156
+  move 23/39: 1 item(s) from 162 to 157
+  move 24/39: 1 item(s) from 162 to 159
+  move 25/39: 1 item(s) from 162 to 160
+  move 26/39: 1 item(s) from 162 to 161
+  move 27/39: 1 item(s) from 165 to 163
+  move 28/39: 1 item(s) from 165 to 164
+  move 29/39: 1 item(s) from 168 to 167
+  move 30/39: 1 item(s) from 182 to 181
+  move 31/39: 1 item(s) from 186 to 184
+  move 32/39: 1 item(s) from 186 to 185
+  move 33/39: 1 item(s) from 189 to 186
+  move 34/39: 2 item(s) from 189 to 188
+  move 35/39: 1 item(s) from 195 to 193
+  move 36/39: 1 item(s) from 195 to 194
+  move 37/39: 1 item(s) from 199 to 198
+  move 38/39: 1 item(s) from 232 to 199
+  move 39/39: 35 item(s) from 201 to 200
 
 Verifying the archive playlist...
 Verification passed: 1655 tracks in order.
 
 ======================================================================
 Archive tracks: 1655
-Items removed: 1
-Tracks added: 3
-Reorder operations: 84
-Reorder duration: 24.01 seconds
-Finished: 2026-11-28T01:43:25.335985+00:00 (56.6s total)
+Items removed: 0
+Tracks added: 0
+Reorder operations: 39
+Reorder duration: 13.05 seconds
+Finished: 2026-11-29T00:09:10.337161+00:00 (45.9s total)
 ======================================================================
