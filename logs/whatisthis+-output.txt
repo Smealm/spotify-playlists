@@ -1,7 +1,7 @@
 ======================================================================
 Spotify Playlist Reorder
 Newest added -> oldest added, duplicates removed
-Started: 2026-11-28T01:45:54.990347+00:00
+Started: 2026-11-29T00:12:55.674202+00:00
 ======================================================================
 
 Authenticating with Spotify...
@@ -12,7 +12,7 @@ Owner: Smealm
 Playlist ID: 1PNK5SF5TClIEUJ5ZrTa6Q
 
 Reading playlist items...
-Found 47 playlist item(s).
+Found 46 playlist item(s).
 
 No duplicates found.
 
@@ -38,16 +38,16 @@ Desired order (first 10):
      added_at=2026-08-08T20:49:13+00:00
  10. 2 Me - smle, Kiddo A.I., Nick Smith
      added_at=2026-08-08T00:06:46+00:00
-... and 37 more
+... and 36 more
 ----------------------------------------------------------------------
 Playlist is already in the desired order.
 
 Verifying the playlist...
-Verification passed: 47 tracks in order.
+Verification passed: 46 tracks in order.
 
 ======================================================================
 Duplicates removed: 0
 Reorder operations: 0
 Reorder duration: 0.00 seconds
-Finished: 2026-11-28T01:45:56.774668+00:00 (1.8s total)
+Finished: 2026-11-29T00:12:57.793505+00:00 (2.1s total)
 ======================================================================
