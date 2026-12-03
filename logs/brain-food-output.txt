@@ -2,7 +2,7 @@
 Spotify Playlist Archive Sync
 Current playlist order on top, full history below
 Duplicates: same Spotify ID, or same name/artist/duration
-Started: 2026-12-02T15:22:44.495587+00:00
+Started: 2026-12-03T20:02:08.559023+00:00
 ======================================================================
 
 Reading the archived history...
@@ -20,46 +20,67 @@ Duplicates dropped: 283 (same id: 200, same name/artist/duration: 83)
 Reading the archive playlist...
 Archive playlist before: 1170 item(s)
 No tracks are missing from the archive playlist.
-Reorder plan: 38 operation(s) for 1170 item(s).
-Applying 38 reorder operation(s)...
-  move 1/38: 1 item(s) from 16 to 15
-  move 2/38: 1 item(s) from 48 to 47
-  move 3/38: 1 item(s) from 55 to 52
-  move 4/38: 2 item(s) from 54 to 53
-  move 5/38: 1 item(s) from 70 to 68
-  move 6/38: 1 item(s) from 70 to 69
-  move 7/38: 1 item(s) from 76 to 75
-  move 8/38: 1 item(s) from 80 to 77
-  move 9/38: 1 item(s) from 83 to 82
-  move 10/38: 1 item(s) from 87 to 86
-  move 11/38: 2 item(s) from 93 to 92
-  move 12/38: 1 item(s) from 97 to 96
-  move 13/38: 1 item(s) from 100 to 98
-  move 14/38: 1 item(s) from 102 to 101
-  move 15/38: 1 item(s) from 104 to 102
-  move 16/38: 1 item(s) from 104 to 103
-  move 17/38: 1 item(s) from 108 to 107
-  move 18/38: 1 item(s) from 116 to 115
-  move 19/38: 1 item(s) from 120 to 119
-  move 20/38: 1 item(s) from 127 to 122
-  move 21/38: 1 item(s) from 125 to 123
-  move 22/38: 1 item(s) from 125 to 124
-  move 23/38: 1 item(s) from 135 to 134
-  move 24/38: 1 item(s) from 139 to 136
-  move 25/38: 1 item(s) from 145 to 140
-  move 26/38: 1 item(s) from 142 to 141
-  move 27/38: 1 item(s) from 148 to 144
-  move 28/38: 1 item(s) from 149 to 148
-  move 29/38: 1 item(s) from 156 to 154
-  move 30/38: 1 item(s) from 158 to 157
-  move 31/38: 1 item(s) from 160 to 159
-  move 32/38: 1 item(s) from 162 to 161
-  move 33/38: 1 item(s) from 166 to 163
-  move 34/38: 1 item(s) from 171 to 170
-  move 35/38: 1 item(s) from 184 to 183
-  move 36/38: 1 item(s) from 193 to 189
-  move 37/38: 1 item(s) from 195 to 194
-  move 38/38: 1 item(s) from 199 to 198
+Reorder plan: 59 operation(s) for 1170 item(s).
+Applying 59 reorder operation(s)...
+  move 1/59: 1 item(s) from 14 to 13
+  move 2/59: 1 item(s) from 35 to 33
+  move 3/59: 1 item(s) from 35 to 34
+  move 4/59: 1 item(s) from 40 to 38
+  move 5/59: 1 item(s) from 40 to 39
+  move 6/59: 1 item(s) from 55 to 50
+  move 7/59: 1 item(s) from 52 to 51
+  move 8/59: 2 item(s) from 54 to 53
+  move 9/59: 1 item(s) from 58 to 57
+  move 10/59: 1 item(s) from 62 to 60
+  move 11/59: 1 item(s) from 62 to 61
+  move 12/59: 1 item(s) from 70 to 68
+  move 13/59: 1 item(s) from 70 to 69
+  move 14/59: 2 item(s) from 78 to 77
+  move 15/59: 2 item(s) from 82 to 81
+  move 16/59: 1 item(s) from 86 to 85
+  move 17/59: 1 item(s) from 88 to 87
+  move 18/59: 1 item(s) from 90 to 89
+  move 19/59: 1 item(s) from 94 to 92
+  move 20/59: 1 item(s) from 98 to 93
+  move 21/59: 1 item(s) from 96 to 95
+  move 22/59: 1 item(s) from 105 to 101
+  move 23/59: 1 item(s) from 105 to 102
+  move 24/59: 1 item(s) from 105 to 103
+  move 25/59: 1 item(s) from 105 to 104
+  move 26/59: 1 item(s) from 110 to 109
+  move 27/59: 1 item(s) from 114 to 113
+  move 28/59: 1 item(s) from 122 to 119
+  move 29/59: 2 item(s) from 122 to 121
+  move 30/59: 1 item(s) from 125 to 123
+  move 31/59: 1 item(s) from 126 to 125
+  move 32/59: 1 item(s) from 129 to 128
+  move 33/59: 1 item(s) from 131 to 130
+  move 34/59: 1 item(s) from 134 to 133
+  move 35/59: 1 item(s) from 137 to 136
+  move 36/59: 1 item(s) from 148 to 140
+  move 37/59: 1 item(s) from 148 to 141
+  move 38/59: 1 item(s) from 143 to 142
+  move 39/59: 1 item(s) from 145 to 144
+  move 40/59: 1 item(s) from 149 to 145
+  move 41/59: 1 item(s) from 150 to 147
+  move 42/59: 1 item(s) from 149 to 148
+  move 43/59: 1 item(s) from 153 to 152
+  move 44/59: 1 item(s) from 159 to 154
+  move 45/59: 2 item(s) from 157 to 156
+  move 46/59: 1 item(s) from 165 to 164
+  move 47/59: 2 item(s) from 171 to 168
+  move 48/59: 1 item(s) from 179 to 177
+  move 49/59: 1 item(s) from 181 to 180
+  move 50/59: 1 item(s) from 189 to 182
+  move 51/59: 1 item(s) from 185 to 183
+  move 52/59: 1 item(s) from 185 to 184
+  move 53/59: 1 item(s) from 190 to 185
+  move 54/59: 1 item(s) from 188 to 186
+  move 55/59: 1 item(s) from 190 to 189
+  move 56/59: 1 item(s) from 193 to 192
+  move 57/59: 1 item(s) from 195 to 194
+  move 58/59: 1 item(s) from 241 to 199
+  move 59/59: 3 item(s) from 201 to 200
 
 Verifying the archive playlist...
 Verification passed: 1170 tracks in order.
@@ -68,7 +89,7 @@ Verification passed: 1170 tracks in order.
 Archive tracks: 1170
 Items removed: 0
 Tracks added: 0
-Reorder operations: 38
-Reorder duration: 9.41 seconds
-Finished: 2026-12-02T15:23:13.705809+00:00 (29.2s total)
+Reorder operations: 59
+Reorder duration: 17.52 seconds
+Finished: 2026-12-03T20:02:48.203611+00:00 (39.6s total)
 ======================================================================
