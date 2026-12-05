@@ -2,11 +2,11 @@
 Spotify Playlist Archive Sync
 Current playlist order on top, full history below
 Duplicates: same Spotify ID, or same name/artist/duration
-Started: 2026-12-03T20:00:15.382984+00:00
+Started: 2026-12-05T01:26:29.751759+00:00
 ======================================================================
 
 Reading the archived history...
-History tracks: 1673 unique Spotify IDs
+History tracks: 1682 unique Spotify IDs
 
 Authenticating with Spotify...
 
@@ -14,68 +14,171 @@ Reading the source playlist's current order...
 Live source playlist unavailable: GET https://api.spotify.com/v1/playlists/37i9dQZF1DX5Q27plkaOQ3/items failed (404): {"error": {"status": 404, "message": "Resource not found" } }
 Falling back to the archive's pretty snapshot.
 Current order tracks: 200
-Target archive: 1655 unique tracks
+Target archive: 1664 unique tracks
 Duplicates dropped: 218 (same id: 200, same name/artist/duration: 18)
 
 Reading the archive playlist...
 Archive playlist before: 1655 item(s)
-No tracks are missing from the archive playlist.
-Reorder plan: 45 operation(s) for 1655 item(s).
-Applying 45 reorder operation(s)...
-  move 1/45: 1 item(s) from 44 to 43
-  move 2/45: 1 item(s) from 49 to 48
-  move 3/45: 2 item(s) from 54 to 53
-  move 4/45: 1 item(s) from 60 to 59
-  move 5/45: 1 item(s) from 65 to 63
-  move 6/45: 1 item(s) from 68 to 67
-  move 7/45: 1 item(s) from 70 to 69
-  move 8/45: 1 item(s) from 73 to 72
-  move 9/45: 1 item(s) from 77 to 75
-  move 10/45: 1 item(s) from 77 to 76
-  move 11/45: 1 item(s) from 82 to 81
-  move 12/45: 1 item(s) from 85 to 84
-  move 13/45: 1 item(s) from 98 to 97
-  move 14/45: 1 item(s) from 103 to 102
-  move 15/45: 1 item(s) from 111 to 110
-  move 16/45: 1 item(s) from 115 to 114
-  move 17/45: 2 item(s) from 120 to 119
-  move 18/45: 1 item(s) from 125 to 122
-  move 19/45: 1 item(s) from 125 to 123
-  move 20/45: 1 item(s) from 128 to 126
-  move 21/45: 1 item(s) from 128 to 127
-  move 22/45: 1 item(s) from 130 to 128
-  move 23/45: 1 item(s) from 131 to 130
-  move 24/45: 1 item(s) from 136 to 135
-  move 25/45: 1 item(s) from 138 to 137
-  move 26/45: 1 item(s) from 141 to 140
-  move 27/45: 2 item(s) from 144 to 142
-  move 28/45: 1 item(s) from 147 to 144
-  move 29/45: 2 item(s) from 147 to 146
-  move 30/45: 1 item(s) from 150 to 149
-  move 31/45: 1 item(s) from 156 to 155
-  move 32/45: 1 item(s) from 162 to 160
-  move 33/45: 1 item(s) from 170 to 165
-  move 34/45: 1 item(s) from 168 to 166
-  move 35/45: 1 item(s) from 168 to 167
-  move 36/45: 1 item(s) from 170 to 169
-  move 37/45: 1 item(s) from 179 to 170
-  move 38/45: 1 item(s) from 186 to 181
-  move 39/45: 1 item(s) from 190 to 187
-  move 40/45: 1 item(s) from 190 to 188
-  move 41/45: 1 item(s) from 190 to 189
-  move 42/45: 2 item(s) from 193 to 192
-  move 43/45: 1 item(s) from 196 to 195
-  move 44/45: 2 item(s) from 198 to 196
-  move 45/45: 1 item(s) from 199 to 198
+Adding 9 missing track(s)...
+  added 9/9
+Reorder plan: 147 operation(s) for 1664 item(s).
+Applying 147 reorder operation(s)...
+  move 1/147: 1 item(s) from 13 to 0
+  move 2/147: 2 item(s) from 2 to 1
+  move 3/147: 1 item(s) from 1655 to 3
+  move 4/147: 2 item(s) from 6 to 4
+  move 5/147: 1 item(s) from 9 to 6
+  move 6/147: 1 item(s) from 1656 to 7
+  move 7/147: 1 item(s) from 11 to 8
+  move 8/147: 2 item(s) from 13 to 10
+  move 9/147: 1 item(s) from 1657 to 12
+  move 10/147: 1 item(s) from 15 to 13
+  move 11/147: 1 item(s) from 17 to 14
+  move 12/147: 1 item(s) from 1658 to 15
+  move 13/147: 1 item(s) from 20 to 16
+  move 14/147: 1 item(s) from 1659 to 17
+  move 15/147: 2 item(s) from 23 to 18
+  move 16/147: 1 item(s) from 1660 to 20
+  move 17/147: 1 item(s) from 27 to 21
+  move 18/147: 1 item(s) from 1661 to 22
+  move 19/147: 1 item(s) from 30 to 23
+  move 20/147: 1 item(s) from 26 to 24
+  move 21/147: 8 item(s) from 32 to 25
+  move 22/147: 2 item(s) from 38 to 33
+  move 23/147: 1 item(s) from 38 to 35
+  move 24/147: 1 item(s) from 43 to 36
+  move 25/147: 1 item(s) from 39 to 37
+  move 26/147: 3 item(s) from 46 to 39
+  move 27/147: 2 item(s) from 47 to 42
+  move 28/147: 1 item(s) from 1662 to 44
+  move 29/147: 1 item(s) from 47 to 45
+  move 30/147: 3 item(s) from 50 to 46
+  move 31/147: 1 item(s) from 1663 to 49
+  move 32/147: 1 item(s) from 54 to 50
+  move 33/147: 2 item(s) from 56 to 51
+  move 34/147: 4 item(s) from 57 to 53
+  move 35/147: 1 item(s) from 62 to 57
+  move 36/147: 1 item(s) from 64 to 58
+  move 37/147: 6 item(s) from 63 to 59
+  move 38/147: 1 item(s) from 74 to 65
+  move 39/147: 1 item(s) from 76 to 66
+  move 40/147: 2 item(s) from 73 to 67
+  move 41/147: 1 item(s) from 76 to 69
+  move 42/147: 1 item(s) from 74 to 70
+  move 43/147: 2 item(s) from 76 to 71
+  move 44/147: 1 item(s) from 79 to 73
+  move 45/147: 7 item(s) from 79 to 74
+  move 46/147: 1 item(s) from 87 to 81
+  move 47/147: 2 item(s) from 87 to 82
+  move 48/147: 1 item(s) from 90 to 84
+  move 49/147: 1 item(s) from 90 to 85
+  move 50/147: 1 item(s) from 92 to 86
+  move 51/147: 2 item(s) from 92 to 87
+  move 52/147: 2 item(s) from 95 to 89
+  move 53/147: 1 item(s) from 96 to 91
+  move 54/147: 1 item(s) from 98 to 92
+  move 55/147: 5 item(s) from 98 to 93
+  move 56/147: 1 item(s) from 104 to 98
+  move 57/147: 2 item(s) from 104 to 99
+  move 58/147: 1 item(s) from 111 to 101
+  move 59/147: 1 item(s) from 110 to 103
+  move 60/147: 1 item(s) from 110 to 104
+  move 61/147: 1 item(s) from 110 to 105
+  move 62/147: 5 item(s) from 110 to 106
+  move 63/147: 1 item(s) from 119 to 111
+  move 64/147: 1 item(s) from 113 to 112
+  move 65/147: 1 item(s) from 117 to 113
+  move 66/147: 3 item(s) from 117 to 114
+  move 67/147: 3 item(s) from 121 to 117
+  move 68/147: 4 item(s) from 123 to 120
+  move 69/147: 1 item(s) from 128 to 124
+  move 70/147: 1 item(s) from 131 to 125
+  move 71/147: 2 item(s) from 129 to 126
+  move 72/147: 1 item(s) from 132 to 128
+  move 73/147: 2 item(s) from 132 to 129
+  move 74/147: 1 item(s) from 135 to 131
+  move 75/147: 1 item(s) from 139 to 132
+  move 76/147: 1 item(s) from 136 to 133
+  move 77/147: 1 item(s) from 138 to 134
+  move 78/147: 1 item(s) from 138 to 135
+  move 79/147: 1 item(s) from 143 to 136
+  move 80/147: 1 item(s) from 143 to 137
+  move 81/147: 1 item(s) from 143 to 138
+  move 82/147: 1 item(s) from 143 to 139
+  move 83/147: 5 item(s) from 143 to 140
+  move 84/147: 1 item(s) from 149 to 145
+  move 85/147: 3 item(s) from 149 to 146
+  move 86/147: 1 item(s) from 153 to 149
+  move 87/147: 1 item(s) from 155 to 150
+  move 88/147: 1 item(s) from 154 to 151
+  move 89/147: 1 item(s) from 156 to 152
+  move 90/147: 1 item(s) from 158 to 153
+  move 91/147: 1 item(s) from 160 to 154
+  move 92/147: 1 item(s) from 160 to 155
+  move 93/147: 2 item(s) from 159 to 156
+  move 94/147: 1 item(s) from 164 to 158
+  move 95/147: 1 item(s) from 179 to 159
+  move 96/147: 1 item(s) from 163 to 160
+  move 97/147: 2 item(s) from 165 to 161
+  move 98/147: 1 item(s) from 175 to 163
+  move 99/147: 1 item(s) from 169 to 164
+  move 100/147: 1 item(s) from 171 to 165
+  move 101/147: 1 item(s) from 170 to 166
+  move 102/147: 1 item(s) from 172 to 167
+  move 103/147: 1 item(s) from 172 to 168
+  move 104/147: 3 item(s) from 172 to 169
+  move 105/147: 1 item(s) from 176 to 172
+  move 106/147: 1 item(s) from 180 to 173
+  move 107/147: 3 item(s) from 177 to 174
+  move 108/147: 1 item(s) from 181 to 177
+  move 109/147: 1 item(s) from 183 to 178
+  move 110/147: 1 item(s) from 182 to 179
+  move 111/147: 1 item(s) from 185 to 180
+  move 112/147: 1 item(s) from 184 to 181
+  move 113/147: 1 item(s) from 183 to 182
+  move 114/147: 1 item(s) from 186 to 183
+  move 115/147: 1 item(s) from 186 to 184
+  move 116/147: 1 item(s) from 188 to 185
+  move 117/147: 1 item(s) from 188 to 186
+  move 118/147: 1 item(s) from 190 to 187
+  move 119/147: 2 item(s) from 190 to 188
+  move 120/147: 1 item(s) from 200 to 190
+  move 121/147: 1 item(s) from 195 to 191
+  move 122/147: 1 item(s) from 194 to 192
+  move 123/147: 1 item(s) from 197 to 193
+  move 124/147: 1 item(s) from 196 to 194
+  move 125/147: 1 item(s) from 198 to 195
+  move 126/147: 1 item(s) from 198 to 196
+  move 127/147: 1 item(s) from 205 to 197
+  move 128/147: 1 item(s) from 203 to 198
+  move 129/147: 1 item(s) from 201 to 199
+  move 130/147: 9 item(s) from 209 to 201
+  move 131/147: 25 item(s) from 217 to 210
+  move 132/147: 1 item(s) from 239 to 235
+  move 133/147: 6 item(s) from 242 to 236
+  move 134/147: 1 item(s) from 245 to 242
+  move 135/147: 2 item(s) from 248 to 243
+  move 136/147: 1 item(s) from 247 to 245
+  move 137/147: 28 item(s) from 250 to 246
+  move 138/147: 1 item(s) from 275 to 274
+  move 139/147: 100 item(s) from 278 to 275
+  move 140/147: 100 item(s) from 378 to 375
+  move 141/147: 85 item(s) from 478 to 475
+  move 142/147: 100 item(s) from 563 to 561
+  move 143/147: 100 item(s) from 663 to 661
+  move 144/147: 100 item(s) from 763 to 761
+  move 145/147: 100 item(s) from 863 to 861
+  move 146/147: 14 item(s) from 963 to 961
+  move 147/147: 71 item(s) from 976 to 975
 
 Verifying the archive playlist...
-Verification passed: 1655 tracks in order.
+Verification passed: 1664 tracks in order.
 
 ======================================================================
-Archive tracks: 1655
+Archive tracks: 1664
 Items removed: 0
-Tracks added: 0
-Reorder operations: 45
-Reorder duration: 12.61 seconds
-Finished: 2026-12-03T20:00:59.728647+00:00 (44.3s total)
+Tracks added: 9
+Reorder operations: 147
+Reorder duration: 47.49 seconds
+Finished: 2026-12-05T01:27:54.337757+00:00 (84.6s total)
 ======================================================================
