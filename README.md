@@ -149,17 +149,11 @@ change without touching Spotify.
 
 A Development Mode app stops working while the account that owns it has no
 active Premium subscription; Spotify answers `403` with "Active premium
-subscription required for the owner of the app". That exact response is caught
-and the request retried once with a first-party web player token taken from
-`SPOTIFY_SP_DC` (the `sp_dc` cookie of a logged-in open.spotify.com session).
-Without the variable the original error is raised unchanged.
-
-As of December 2026 this fallback no longer rescues a run. Spotify serves
-`open.spotify.com/get_access_token` as a `403 URL Blocked` page to non-browser
-clients whatever the cookie is, and `open.spotify.com/api/token` answers that
-using it is "not permitted under the Spotify Developer Terms and Developer
-Policy". Restoring the schedules therefore needs Premium on the app owner's
-account, or an app owned by an account that has it.
+subscription required for the owner of the app" and every request fails until
+Premium is restored on the owning account, or the app moves to one that has
+it. There is no workaround built in: an earlier `sp_dc` web player fallback was
+removed, because Spotify serves that token endpoint as a `403 URL Blocked` page
+to non-browser clients and states it may not be used.
 
 ## `archive-playlists.py`
 
