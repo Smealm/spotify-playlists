@@ -2,11 +2,11 @@
 Spotify Playlist Archive Sync
 Current playlist order on top, full history below
 Duplicates: same Spotify ID, or same name/artist/duration
-Started: 2026-12-03T20:00:43.627226+00:00
+Started: 2026-12-05T01:28:13.482888+00:00
 ======================================================================
 
 Reading the archived history...
-History tracks: 1589 unique Spotify IDs
+History tracks: 1600 unique Spotify IDs
 
 Authenticating with Spotify...
 
@@ -14,23 +14,66 @@ Reading the source playlist's current order...
 Live source playlist unavailable: GET https://api.spotify.com/v1/playlists/37i9dQZF1DXdgz8ZB7c2CP/items failed (404): {"error": {"status": 404, "message": "Resource not found" } }
 Falling back to the archive's pretty snapshot.
 Current order tracks: 100
-Target archive: 1544 unique tracks
+Target archive: 1555 unique tracks
 Duplicates dropped: 145 (same id: 100, same name/artist/duration: 45)
 
 Reading the archive playlist...
 Archive playlist before: 1544 item(s)
-No tracks are missing from the archive playlist.
-Reorder plan: 0 operation(s) for 1544 item(s).
-Playlist is already in the desired order.
+Adding 11 missing track(s)...
+  added 11/11
+Reorder plan: 42 operation(s) for 1555 item(s).
+Applying 42 reorder operation(s)...
+  move 1/42: 1 item(s) from 1544 to 0
+  move 2/42: 1 item(s) from 3 to 2
+  move 3/42: 1 item(s) from 5 to 3
+  move 4/42: 1 item(s) from 9 to 4
+  move 5/42: 1 item(s) from 1545 to 5
+  move 6/42: 1 item(s) from 8 to 6
+  move 7/42: 1 item(s) from 8 to 7
+  move 8/42: 1 item(s) from 1546 to 8
+  move 9/42: 2 item(s) from 1547 to 10
+  move 10/42: 2 item(s) from 14 to 12
+  move 11/42: 1 item(s) from 1549 to 14
+  move 12/42: 1 item(s) from 19 to 15
+  move 13/42: 1 item(s) from 1550 to 16
+  move 14/42: 1 item(s) from 21 to 17
+  move 15/42: 1 item(s) from 19 to 18
+  move 16/42: 1 item(s) from 1551 to 20
+  move 17/42: 1 item(s) from 1552 to 22
+  move 18/42: 1 item(s) from 1553 to 26
+  move 19/42: 1 item(s) from 1554 to 29
+  move 20/42: 1 item(s) from 52 to 51
+  move 21/42: 7 item(s) from 55 to 52
+  move 22/42: 10 item(s) from 63 to 59
+  move 23/42: 7 item(s) from 74 to 69
+  move 24/42: 2 item(s) from 82 to 76
+  move 25/42: 2 item(s) from 85 to 78
+  move 26/42: 17 item(s) from 88 to 80
+  move 27/42: 2 item(s) from 107 to 97
+  move 28/42: 1 item(s) from 110 to 99
+  move 29/42: 1 item(s) from 103 to 100
+  move 30/42: 5 item(s) from 111 to 103
+  move 31/42: 5 item(s) from 116 to 109
+  move 32/42: 26 item(s) from 121 to 115
+  move 33/42: 1 item(s) from 142 to 141
+  move 34/42: 1 item(s) from 147 to 142
+  move 35/42: 11 item(s) from 148 to 144
+  move 36/42: 100 item(s) from 159 to 156
+  move 37/42: 66 item(s) from 259 to 256
+  move 38/42: 45 item(s) from 324 to 322
+  move 39/42: 100 item(s) from 368 to 367
+  move 40/42: 100 item(s) from 468 to 467
+  move 41/42: 100 item(s) from 568 to 567
+  move 42/42: 36 item(s) from 668 to 667
 
 Verifying the archive playlist...
-Verification passed: 1544 tracks in order.
+Verification passed: 1555 tracks in order.
 
 ======================================================================
-Archive tracks: 1544
+Archive tracks: 1555
 Items removed: 0
-Tracks added: 0
-Reorder operations: 0
-Reorder duration: 0.00 seconds
-Finished: 2026-12-03T20:01:13.702139+00:00 (30.1s total)
+Tracks added: 11
+Reorder operations: 42
+Reorder duration: 14.18 seconds
+Finished: 2026-12-05T01:28:58.342212+00:00 (44.9s total)
 ======================================================================
