@@ -21,6 +21,13 @@ import requests
 ACCOUNTS_URL = "https://accounts.spotify.com/api/token"
 API_URL = "https://api.spotify.com/v1"
 
+# First-party web player token. Used only when the developer app is blocked
+# because the account that owns it has no active Premium subscription.
+WEB_PLAYER_TOKEN_URL = (
+    "https://open.spotify.com/get_access_token"
+    "?reason=transport&productType=web_player"
+)
+
 # Spotify accepts at most 100 items per playlist mutation request.
 BATCH_SIZE = 100
 
@@ -227,6 +234,59 @@ def get_access_token() -> str:
     return access_token
 
 
+def get_web_player_token() -> tuple[str, int]:
+    """Return a first-party web player token and its expiry in epoch millis.
+
+    The web player is not subject to the Development Mode rule that disables
+    an app when its owner's Premium subscription lapses, so this token keeps
+    the scripts working for that one failure. It needs the account's ``sp_dc``
+    session cookie, supplied through ``SPOTIFY_SP_DC``.
+    """
+    cookie = os.environ.get("SPOTIFY_SP_DC", "").strip()
+
+    if not cookie:
+        raise SpotifyError(
+            "Spotify requires Premium on the app owner and SPOTIFY_SP_DC is not "
+            "set, so the web player fallback is unavailable. Either resubscribe "
+            "or provide the sp_dc cookie."
+        )
+
+    response = requests.get(
+        WEB_PLAYER_TOKEN_URL,
+        headers={
+            "Cookie": f"sp_dc={cookie}",
+            "Accept": "application/json",
+            "User-Agent": (
+                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                "AppleWebKit/537.36 (KHTML, like Gecko) "
+                "Chrome/120.0.0.0 Safari/537.36"
+            ),
+        },
+        timeout=30,
+    )
+
+    if not response.ok:
+        raise SpotifyError(
+            f"Web player token request failed ({response.status_code}): "
+            f"{response.text.strip()[:200]}"
+        )
+
+    payload = response.json()
+    token = payload.get("accessToken")
+    expires_at = int(payload.get("accessTokenExpirationTimestampMs") or 0)
+
+    if not token:
+        raise SpotifyError("Web player token response contained no accessToken.")
+
+    if not payload.get("isAnonymous", True):
+        return token, expires_at
+
+    raise SpotifyError(
+        "The SPOTIFY_SP_DC cookie produced an anonymous web player token; "
+        "the cookie is expired or was copied incorrectly."
+    )
+
+
 def _required_env(name: str) -> str:
     value = os.environ.get(name)
 
@@ -234,6 +294,16 @@ def _required_env(name: str) -> str:
         raise SpotifyError(f"Missing required environment variable: {name}")
 
     return value
+
+
+def _is_premium_owner_block(response) -> bool:
+    """True when Spotify disabled the developer app for a lapsed Premium owner."""
+    if response.status_code != 403:
+        return False
+
+    body = response.text.lower()
+
+    return "premium" in body and "owner of the app" in body
 
 
 class Spotify:
@@ -247,6 +317,18 @@ class Spotify:
                 "Content-Type": "application/json",
             }
         )
+        self._web_player_expires_at = 0
+
+    def _use_web_player_token(self) -> None:
+        """Swap in a first-party web player token after a Premium block."""
+        token, expires_at = get_web_player_token()
+        self._session.headers["Authorization"] = f"Bearer {token}"
+        self._web_player_expires_at = expires_at
+        print(
+            "Spotify blocked the developer app (its owner needs Premium); "
+            "continuing with the web player token.",
+            file=sys.stderr,
+        )
 
     def request(
         self,
@@ -259,6 +341,8 @@ class Spotify:
     ):
         url = path if path.startswith("http") else f"{API_URL}{path}"
 
+        used_fallback = False
+
         for attempt in range(1, attempts + 1):
             response = self._session.request(
                 method,
@@ -267,6 +351,29 @@ class Spotify:
                 json=json,
                 timeout=60,
             )
+
+            if _is_premium_owner_block(response) and not used_fallback:
+                # The developer app is disabled until its owner resubscribes;
+                # the first-party web player token is not subject to that rule.
+                used_fallback = True
+                self._use_web_player_token()
+                response = self._session.request(
+                    method,
+                    url,
+                    params=params,
+                    json=json,
+                    timeout=60,
+                )
+            if response.status_code == 401 and self._web_player_expires_at:
+                # Web player tokens last about an hour; refresh and retry once.
+                self._use_web_player_token()
+                response = self._session.request(
+                    method,
+                    url,
+                    params=params,
+                    json=json,
+                    timeout=60,
+                )
 
             if response.status_code == 429 or response.status_code >= 500:
                 if attempt == attempts:

@@ -42,26 +42,24 @@ These are sorted by the date each track was added, newest first.
 
 # Schedule
 
-Every managed playlist is updated **daily at 2 PM Eastern**.
+Every managed playlist is updated **daily at 2 PM Eastern (EST)**.
 
-GitHub Actions cron runs in UTC and cannot follow daylight saving, so each
-workflow schedules two times:
+GitHub Actions cron runs in UTC and cannot follow daylight saving, so every
+workflow uses one fixed UTC time:
 
 ```text
-18:00 UTC  →  2 PM EDT (daylight saving)
 19:00 UTC  →  2 PM EST (standard time)
+19:00 UTC  →  3 PM EDT (daylight saving)
 ```
 
-A single gate step in the shared workflow checks the actual hour in
-`America/New_York` and skips the run that is not 2 PM, so only one sync happens
-per day, all year.
+There is no time gate: the run always executes. During daylight saving the sync
+lands an hour later in local time, which does not change the result.
 
 Things to know:
 
 * Scheduled GitHub workflows can start a few minutes late when the platform is
   busy. The scripts are idempotent, so a late or repeated run is harmless.
-* Use **Run workflow** in the Actions tab to sync immediately; manual runs skip
-  the time check.
+* Use **Run workflow** in the Actions tab to sync immediately.
 * Each run overwrites its log in `logs/` and commits it back to the repository.
 
 ---
@@ -148,6 +146,15 @@ addable. Those tracks are skipped by Spotify and do not fail the sync.
 Both scripts need `SPOTIFY_CLIENT_ID`, `SPOTIFY_CLIENT_SECRET` and
 `SPOTIFY_REFRESH_TOKEN`, and both accept `--dry-run` to report what would
 change without touching Spotify.
+
+A Development Mode app stops working while the account that owns it has no
+active Premium subscription; Spotify answers `403` with "Active premium
+subscription required for the owner of the app". That exact response is caught
+and the request retried once with a first-party web player token taken from
+`SPOTIFY_SP_DC` (the `sp_dc` cookie of a logged-in open.spotify.com session).
+Without the variable the original error is raised unchanged. The fallback is
+unofficial, is not covered by Spotify's terms, and can stop working at any
+time.
 
 ## `archive-playlists.py`
 
