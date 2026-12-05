@@ -60,6 +60,7 @@ jobs:
           SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
           SPOTIFY_REFRESH_TOKEN: ${{ secrets.SPOTIFY_REFRESH_TOKEN }}
+          SPOTIFY_SP_DC: ${{ secrets.SPOTIFY_SP_DC }}
         run: |
           args=(
             --destination-playlist-id "${{ inputs.destination_playlist_id }}"
