@@ -152,9 +152,14 @@ active Premium subscription; Spotify answers `403` with "Active premium
 subscription required for the owner of the app". That exact response is caught
 and the request retried once with a first-party web player token taken from
 `SPOTIFY_SP_DC` (the `sp_dc` cookie of a logged-in open.spotify.com session).
-Without the variable the original error is raised unchanged. The fallback is
-unofficial, is not covered by Spotify's terms, and can stop working at any
-time.
+Without the variable the original error is raised unchanged.
+
+As of December 2026 this fallback no longer rescues a run. Spotify serves
+`open.spotify.com/get_access_token` as a `403 URL Blocked` page to non-browser
+clients whatever the cookie is, and `open.spotify.com/api/token` answers that
+using it is "not permitted under the Spotify Developer Terms and Developer
+Policy". Restoring the schedules therefore needs Premium on the app owner's
+account, or an app owned by an account that has it.
 
 ## `archive-playlists.py`
 

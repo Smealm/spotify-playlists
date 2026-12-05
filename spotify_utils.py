@@ -266,9 +266,21 @@ def get_web_player_token() -> tuple[str, int]:
     )
 
     if not response.ok:
+        detail = response.text.strip()
+
+        if "URL Blocked" in detail or not detail.startswith("{"):
+            # Spotify now serves this endpoint as a CDN block page, and its API
+            # states that using it is not permitted, so the cookie cannot help.
+            raise SpotifyError(
+                f"Web player token request failed ({response.status_code}): "
+                "Spotify blocked the first-party token endpoint, which its API "
+                "says may not be used. The sp_dc fallback cannot restore access; "
+                "resubscribe, or move the app to an account that has Premium."
+            )
+
         raise SpotifyError(
             f"Web player token request failed ({response.status_code}): "
-            f"{response.text.strip()[:200]}"
+            f"{detail[:200]}"
         )
 
     payload = response.json()
